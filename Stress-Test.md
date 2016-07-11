@@ -14,7 +14,7 @@
 
 ## I) Casos de prueba de stress:
 
-#### [Caso 1A. Desempeño de un nodo virtual de aplicación con 1 CPU y 1 nodo de BD ](https://arq1nnysu.github.io/scenario1A/index.html)
+#### [Caso 1A. Desempeño de un nodo virtual de aplicación con 1 CPU y 1 nodo de BD ](https://arq1nnysu.github.io/scenario1A)
 
 La aplicación respondió sin problema a todos los request. <br/>
 La mayoría de los request fueron respondidos en menos de 800 ms, aunque en el final se encolaron varios pedidos e hicieron que algunos request tarden bastante mas.
@@ -23,8 +23,10 @@ La mayoría de los request fueron respondidos en menos de 800 ms, aunque en el f
 Tuvo una curva creciente con un pico de  20 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
+##### RPM
+tuvo un promedio de 8.040 rpm y en el pico de carga 34.000 rpm
 
-#### [Caso 1B Desempeño de un nodo virtual de aplicación con 2 CPU; y 1 nodo de BD ](https://arq1nnysu.github.io/scenario1B/index.html)
+#### [Caso 1B Desempeño de un nodo virtual de aplicación con 2 CPU; y 1 nodo de BD ](https://arq1nnysu.github.io/scenario1B)
 
 La aplicación respondió sin problema a todos los request. <br/>
 Hubo una mejora en los tiempos de respuesta con respecto a la prueba anterior y la aplicación casi no encoló pedidos.
@@ -32,9 +34,12 @@ Hubo una mejora en los tiempos de respuesta con respecto a la prueba anterior y 
 ##### Network I/O (Mb/s)
 Tuvo una curva creciente con un pico de  25 Mb/s
 ##### CPU usage
+
+##### RPM
+tuvo un promedio de 7.980 rpm y en el pico de carga 24.540 rpm
  
 
-#### [Caso 2A. Desempeño de un nodo virtual de aplicación con 1 CPU; y 2 nodos de BD en réplica (1)](https://arq1nnysu.github.io/scenario2A/index.html)
+#### [Caso 2A. Desempeño de un nodo virtual de aplicación con 1 CPU; y 2 nodos de BD en réplica (1)](https://arq1nnysu.github.io/scenario2A)
 
 La aplicación respondió sin problema a todos los request. <br/>
 Hubo una mejora en los tiempos de respuesta con respecto a la prueba anterior
@@ -44,10 +49,12 @@ Tuvo una curva creciente con un pico de  26 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
 
+##### RPM
+tuvo un promedio de 7.800 rpm y en el pico de carga 37.680 rpm
 
 ## II) Casos de desempeño de Tolerancia a Fallos y Alta Disponibilidad:
 
-#### [Caso 3A. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Slave durante el tope de carga](https://arq1nnysu.github.io/scenario3A/index.html)
+#### [Caso 3A. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Slave durante el tope de carga](https://arq1nnysu.github.io/scenario3A)
 
 Se elimino el nodo slave cuando el test de carga estaba al 80% (1:46). Aparentemente la aplicación no se vio perjudicada por eliminar el nodo, tuvo una performance bastante parecida al de la prueba anterior.
 
@@ -55,9 +62,10 @@ Se elimino el nodo slave cuando el test de carga estaba al 80% (1:46). Aparentem
 Tuvo una curva creciente con un pico de  22 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
+##### RPM
+tuvo un promedio de 8.040 rpm y en el pico de carga 34.260 rpm
 
-
-#### [Caso 3B. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Master durante el tope de carga.](https://arq1nnysu.github.io/scenario3B/index.html)
+#### [Caso 3B. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Master durante el tope de carga.](https://arq1nnysu.github.io/scenario3B)
 
 Se elimino el nodo master cuando el test de carga estaba al 80% (2:07). 
 Notamos que al desconectar el nodo master, la aplicación devolvió algunos request con errores (7 request en total) fueron muy pocos. <br/>
@@ -68,7 +76,8 @@ La aplicación tardó algunos segundos en responder cuando los nodos slaves vota
 Tuvo una curva creciente con un pico de  28.5 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
-
+##### RPM
+tuvo un promedio de 7.800 rpm y en el pico de carga 39.360 rpm
 
 ## Conclusiones:
 
