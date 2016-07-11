@@ -27,7 +27,7 @@ La mayoría de los request fueron respondidos en menos de 800 ms, aunque en el f
 ##### Network I/O (Mb/s)
 Tuvo una curva creciente con un pico de  20 Mb/s
 ##### CPU usage
-Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
+Con este escenario el uso del cpu fue casi del 40% pero con varios picos del 100%
 ##### RPM
 tuvo un promedio de 8k rpm y en el pico de carga 17.5k rpm
 
@@ -119,7 +119,7 @@ Pero un 15% de los request fueron respondidos en mas de 1200 ms.
 ##### Network I/O (Mb/s)
 Tuvo una curva creciente con un pico de  26 Mb/s
 ##### CPU usage
-Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
+Con este escenario el uso del cpu fue casi del 40% pero con varios picos del 100%
 
 ##### RPM
 tuvo un promedio de 6k rpm y en el pico de carga 11k rpm
@@ -236,7 +236,7 @@ Si corremos varias veces los test, los tiempos de respuesta y la performance de 
 Otra cosa que nos pareció raro es que si seguimos el uso de cpu segundo a segundo vemos como varia de por ejemplo 35% a 80% o de 45% a 110% todo el tiempo.
 Con respecto a la performance de la aplicación, notamos que la primer limitación que teníamos era por un error del sistema operativo: "Too many open files". Creíamos que si se tuneaba un poco el sistema operativo, se iba a llegar lograr mejores resultados, pero no fue nuestro caso. Le tiramos mas carga y llegaba un momento donde el server respondía con TimeOut. <br/>
 
-En general parece ser que nuestra aplicación responde bien cuando tiene una carga de 12k rpm. Cuando el Test de carga superaba esa cantidad, los tiempos de respuesta se elevaban bastante.
+En general parece ser que nuestra aplicación responde bien cuando tiene una carga de 10k rpm. Cuando el Test de carga superaba esa cantidad, los tiempos de respuesta se elevaban bastante.
 
 
  
