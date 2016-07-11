@@ -234,7 +234,9 @@ tuvo un promedio de 6k rpm y en el pico de carga 12k rpm
 
 Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. <br/>
 Otra cosa que nos pareció raro es que si seguimos el uso de cpu segundo a segundo vemos como varia de por ejemplo 35% a 80% o de 45% a 110% todo el tiempo.
-Con respecto a la performance de la aplicación, notamos que la primer limitación que teníamos era por un error del sistema operativo: "Too many open files". Creemos que si se tunea un poco el sistema, se puede llegar a tener mejores resultados.
+Con respecto a la performance de la aplicación, notamos que la primer limitación que teníamos era por un error del sistema operativo: "Too many open files". Creíamos que si se tuneaba un poco el sistema operativo, se iba a llegar lograr mejores resultados, pero no fue nuestro caso. Le tiramos mas carga y llegaba un momento donde el server respondía con TimeOut. <br/>
+
+
 
 
 
