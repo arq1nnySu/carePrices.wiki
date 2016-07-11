@@ -22,7 +22,7 @@ La mayoría de los request fueron respondidos en menos de 800 ms, aunque en el f
 ##### Network I/O (Mb/s)
 Tuvo una curva creciente con un pico de  20 Mb/s
 ##### CPU usage
-Con este escenario el uso del cpu fue casi del 60% pero con varios picos del 100%
+Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
 
 #### [Caso 1B Desempeño de un nodo virtual de aplicación con 2 CPU; y 1 nodo de BD ](https://arq1nnysu.github.io/scenario1B/index.html)
 
@@ -42,21 +42,23 @@ Hubo una mejora en los tiempos de respuesta con respecto a la prueba anterior
 ##### Network I/O (Mb/s)
 Tuvo una curva creciente con un pico de  26 Mb/s
 ##### CPU usage
-Con este escenario el uso del cpu fue casi del 70% pero con varios picos del 100%
+Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
 
-#### [Caso 2B. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2)](https://arq1nnysu.github.io/scenario2B/index.html)
+#### [Caso 3A. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Slave durante el tope de carga](https://arq1nnysu.github.io/scenario3A/index.html)
 
-La aplicación  tuvo una pequeña baja en su rendimiento y hubo muchos mas request con tiempo mayor a 1200 ms. 
+Se elimino el nodo slave cuando el test de carga estaba al 80% (1:46). Aparentemente la aplicación no se vio perjudicada por eliminar el nodo, tuvo una performance bastante parecida al de la prueba anterior.
 
 ##### Network I/O (Mb/s)
-Tuvo una curva creciente con un pico de  26 Mb/s
+Tuvo una curva creciente con un pico de  22 Mb/s
 ##### CPU usage
-Con este escenario el uso del cpu fue casi del 70% pero con varios picos del 100%
+Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
 
 
 ## Conclusiones:
 
 Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. 
+Otra cosa que nos pareció raro es que si seguimos el uso de cpu segundo a segundo vemos como varia de por ejemplo 35% a 80% o de 45% a 110% todo el tiempo.
+ 
 
 
  
