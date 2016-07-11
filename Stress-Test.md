@@ -1,6 +1,11 @@
 # Test de Stress
 
-#### Cáda realizó las siguientes operaciones:
+### Problemas encontrados:
+Tuvimos varios problemas con docker, principalmente en OS X. Los primeros problemas era con la **docker-toolbox**(que levanta una VM en de linux para correr docker nativo de linux ). Con esta version tenia problemas con la comunicación entre aplicaciones que corrían en distintos contenedores. </br>
+Luego salió la version beta de docker nativo para este SO. Funciona bastante mejor pero tiene problemas cuando le metemos carga a los contenedores, docker mata a todos los contenedores corriendo.<br/>
+Por esos motivos tuvimos que correr siempre las pruebas en una sola máquina con linux.
+
+#### En cada escenario se realizó las siguientes operaciones:
 
 1. Productos, con una rampa de 5 a 10 usuarios durante 10 minutos
  * Lista los productos
@@ -169,6 +174,8 @@ tuvo un promedio de 7.800 rpm y en el pico de carga 39.360 rpm
 Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. <br/>
 Otra cosa que nos pareció raro es que si seguimos el uso de cpu segundo a segundo vemos como varia de por ejemplo 35% a 80% o de 45% a 110% todo el tiempo.
 Con respecto a la performance de la aplicación, notamos que la primer limitación que teníamos era por un error del sistema operativo: "Too many open files". Creemos que si se tunea un poco el sistema, se puede llegar a tener mejores resultados.
+
+
 
  
 
