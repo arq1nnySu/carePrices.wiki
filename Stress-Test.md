@@ -83,6 +83,7 @@ tuvo un promedio de 7.800 rpm y en el pico de carga 39.360 rpm
 
 Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. <br/>
 Otra cosa que nos pareció raro es que si seguimos el uso de cpu segundo a segundo vemos como varia de por ejemplo 35% a 80% o de 45% a 110% todo el tiempo.
+Con respecto a la performance de la aplicación, notamos que la primer limitación que teníamos era por un error del sistema operativo: "Too many open files". Creemos que si se tunea un poco el sistema, se puede llegar a tener mejores resultados.
 
  
 
