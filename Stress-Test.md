@@ -54,4 +54,9 @@ Tuvo una curva creciente con un pico de  26 Mb/s
 Con este escenario el uso del cpu fue casi del 70% pero con varios picos del 100%
 
 
+## Conclusiones:
+
+Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. 
+
+
  
