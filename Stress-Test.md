@@ -103,8 +103,39 @@ tuvo un promedio de 6k rpm y en el pico de carga 12k rpm
 
 ##### Memory
 
-[![Throughput](https://arq1nnysu.github.io/scenario1B/images/memory.png)](https://rpm.newrelic.com/public/charts/1LMupp0dPD0)
+[![Throughput](https://arq1nnysu.github.io/scenario2A/images/memory.png)](https://rpm.newrelic.com/public/charts/1LMupp0dPD0)
 
+
+#### [Caso 2B. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2)](https://arq1nnysu.github.io/scenario2B)
+
+La aplicación respondió sin problema a todos los request. <br/>
+Pero un 15% de los request fueron respondidos en mas de 1200 ms. 
+
+##### Network I/O (Mb/s)
+Tuvo una curva creciente con un pico de  26 Mb/s
+##### CPU usage
+Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
+
+##### RPM
+tuvo un promedio de 6k rpm y en el pico de carga 11k rpm
+ 
+##### Response Percentiles
+
+[![Response Percentiles](https://arq1nnysu.github.io/scenario2B/images/request.png)](https://rpm.newrelic.com/public/charts/5sM5A2RdsvJ)
+
+
+##### Throughput
+
+[![Throughput](https://arq1nnysu.github.io/scenario2B/images/throughput.png)](https://rpm.newrelic.com/public/charts/hSgwOi41mnA)
+
+
+##### Garbage collection
+
+[![Throughput](https://arq1nnysu.github.io/scenario2B/images/GC.png)](https://rpm.newrelic.com/public/charts/7qJEGtilan3)
+
+##### Memory
+
+[![Throughput](https://arq1nnysu.github.io/scenario2B/images/memory.png)](https://rpm.newrelic.com/public/charts/1LMupp0dPD0)
 
 ## II) Casos de desempeño de Tolerancia a Fallos y Alta Disponibilidad:
 
