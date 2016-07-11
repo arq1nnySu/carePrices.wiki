@@ -155,6 +155,22 @@ Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110
 ##### RPM
 tuvo un promedio de 8.040 rpm y en el pico de carga 34.260 rpm
 
+##### Response Percentiles
+[![Response Percentiles](https://arq1nnysu.github.io/scenario3A/images/request.png)](https://rpm.newrelic.com/public/charts/eB1nLy1n8w0)
+
+##### Throughput
+
+[![Throughput](https://arq1nnysu.github.io/scenario3A/images/throughput.png)](https://rpm.newrelic.com/public/charts/cQpcvQiKRND)
+
+##### Garbage collection
+
+[![Throughput](https://arq1nnysu.github.io/scenario3A/images/GC.png)](https://rpm.newrelic.com/public/charts/f5IXcxfmBGE)
+
+##### Memory
+
+[![Throughput](https://arq1nnysu.github.io/scenario3A/images/memory.png)](https://rpm.newrelic.com/public/charts/gSbpBZkmfWe)
+
+
 #### [Caso 3B. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Master durante el tope de carga.](https://arq1nnysu.github.io/scenario3B)
 
 Se elimino el nodo master cuando el test de carga estaba al 80% (2:07). 
