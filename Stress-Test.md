@@ -57,10 +57,24 @@ Tuvo una curva creciente con un pico de  22 Mb/s
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
 
 
+#### [Caso 3B. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Master durante el tope de carga.](https://arq1nnysu.github.io/scenario3B/index.html)
+
+Se elimino el nodo master cuando el test de carga estaba al 80% (2:07). 
+Notamos que al desconectar el nodo master, la aplicación devolvió algunos request con errores (7 request en total) fueron muy pocos. <br/>
+La aplicación tardó algunos segundos en responder cuando los nodos slaves votaban para ver quien era el nuevo master, después de alrededor de 15 seg, volvió a responder normalmente.
+
+
+##### Network I/O (Mb/s)
+Tuvo una curva creciente con un pico de  28.5 Mb/s
+##### CPU usage
+Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
+
+
 ## Conclusiones:
 
-Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. 
+Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. <br/>
 Otra cosa que nos pareció raro es que si seguimos el uso de cpu segundo a segundo vemos como varia de por ejemplo 35% a 80% o de 45% a 110% todo el tiempo.
+
  
 
 
