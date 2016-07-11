@@ -24,7 +24,7 @@ Tuvo una curva creciente con un pico de  20 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
 ##### RPM
-tuvo un promedio de 8.040 rpm y en el pico de carga 34.000 rpm
+tuvo un promedio de 8k rpm y en el pico de carga 17.5k rpm
 
 ##### Response Percentiles
 
@@ -85,7 +85,26 @@ Tuvo una curva creciente con un pico de  26 Mb/s
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
 
 ##### RPM
-tuvo un promedio de 7.800 rpm y en el pico de carga 37.680 rpm
+tuvo un promedio de 6k rpm y en el pico de carga 12k rpm
+ 
+##### Response Percentiles
+
+[![Response Percentiles](https://arq1nnysu.github.io/scenario2A/images/request.png)](https://rpm.newrelic.com/public/charts/6pfa9bDWVkY)
+
+##### Throughput
+
+[![Throughput](https://arq1nnysu.github.io/scenario2A/images/throughput.png)](https://rpm.newrelic.com/public/charts/teA05eMbQC)
+
+
+##### Garbage collection
+
+[![Throughput](https://arq1nnysu.github.io/scenario2A/images/GC.png)](https://rpm.newrelic.com/public/charts/4JO3x1p8rJV)
+
+
+##### Memory
+
+[![Throughput](https://arq1nnysu.github.io/scenario1B/images/memory.png)](https://rpm.newrelic.com/public/charts/1LMupp0dPD0)
+
 
 ## II) Casos de desempeño de Tolerancia a Fallos y Alta Disponibilidad:
 
