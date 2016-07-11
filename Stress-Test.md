@@ -200,6 +200,36 @@ tuvo un promedio de 6k rpm y en el pico de carga 39.360 rpm
 
 [![Throughput](https://arq1nnysu.github.io/scenario3B/images/memory.png)](https://rpm.newrelic.com/public/charts/gSbpBZkmfWe)
 
+
+
+#### [Caso 3C. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Master durante el tope de carga y luego reintegrarlo al Cluster.](https://arq1nnysu.github.io/scenario3C)
+
+Se elimino el nodo master cuando el test de carga estaba al 80% (17:32) y 30 seg después volvimos a levantar el ex nodo master, pero cuando se vuelve a unir al cluster, ya existe un nuevo master y el nodo se reincorpora como slave. <br/>
+Después a grandes rasgos, la aplicación se comportó igual que la prueba anterior.
+
+##### Network I/O (Mb/s)
+Tuvo una curva creciente con un pico de  27.2 Mb/s
+##### CPU usage
+Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
+##### RPM
+tuvo un promedio de 6k rpm y en el pico de carga 12k rpm
+
+##### Response Percentiles
+[![Response Percentiles](https://arq1nnysu.github.io/scenario3C/images/request.png)](https://rpm.newrelic.com/public/charts/fld6zF7vIQ6)
+
+##### Throughput
+
+[![Throughput](https://arq1nnysu.github.io/scenario3C/images/throughput.png)](https://rpm.newrelic.com/public/charts/1fQ4gO6btxM)
+
+##### Garbage collection
+
+[![Throughput](https://arq1nnysu.github.io/scenario3B/images/GC.png)](https://rpm.newrelic.com/public/charts/4Tw6uNhkAp2)
+
+
+##### Memory
+
+[![Throughput](https://arq1nnysu.github.io/scenario3C/images/memory.png)]
+
 ## Conclusiones:
 
 Si corremos varias veces los test, los tiempos de respuesta y la performance de la aplicación varia. <br/>
