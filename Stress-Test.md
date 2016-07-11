@@ -228,7 +228,7 @@ tuvo un promedio de 6k rpm y en el pico de carga 12k rpm
 
 ##### Memory
 
-[![Throughput](https://arq1nnysu.github.io/scenario3C/images/memory.png)]
+![Throughput](https://arq1nnysu.github.io/scenario3C/images/memory.png)
 
 ## Conclusiones:
 
