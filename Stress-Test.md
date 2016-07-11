@@ -1,11 +1,11 @@
 # Test de Stress
 
 ### Problemas encontrados:
-Tuvimos varios problemas con docker, principalmente en OS X. Los primeros problemas era con la **docker-toolbox**(que levanta una VM en de linux para correr docker nativo de linux ). Con esta version tenia problemas con la comunicación entre aplicaciones que corrían en distintos contenedores. </br>
+Tuvimos varios problemas con docker, principalmente en OS X. Los primeros problemas era con la **docker-toolbox**(que levanta una VM en de linux para correr docker nativo de linux ). Con esta version tenia problemas con la comunicación entre aplicaciones que corrían en distintos contenedores. <br/>
 Luego salió la version beta de docker nativo para este SO. Funciona bastante mejor pero tiene problemas cuando le metemos carga a los contenedores, docker mata a todos los contenedores corriendo.<br/>
 Por esos motivos tuvimos que correr siempre las pruebas en una sola máquina con linux.
 
-#### En cada escenario se realizó las siguientes operaciones:
+### En cada escenario se realizó las siguientes operaciones:
 
 1. Productos, con una rampa de 5 a 10 usuarios durante 10 minutos
  * Lista los productos
