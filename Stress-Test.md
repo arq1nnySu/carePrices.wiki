@@ -238,6 +238,14 @@ Con respecto a la performance de la aplicación, notamos que la primer limitaci�
 
 En general parece ser que nuestra aplicación responde bien cuando tiene una carga de 10k rpm. Cuando el Test de carga superaba esa cantidad, los tiempos de respuesta se elevaban bastante.
 
+Luego de exponer nuestro informe y recibir el feedback, decidimos hacer los siguientes pasos para poder mejorar el comportamiento de nuestra aplicación:
+
+* Configurar el GC que requiere active 
+* Sacar active de nuestra aplicación, que la app cuando atienda los pedidos directamente le pegue a la base de datos.
+* Configurar gatling para que evite dejar las conexiones activas.
+
+ 
+
 
  
 
