@@ -67,7 +67,7 @@ tuvo un promedio de 6.2k rpm y en el pico de carga 12k rpm
 
 ##### Garbage collection
 
-[![Throughput](https://arq1nnysu.github.io/scenario1A/images/GC.png)](https://rpm.newrelic.com/public/charts/5wQaSWdtq3F)
+[![Throughput](https://arq1nnysu.github.io/scenario1B/images/GC.png)](https://rpm.newrelic.com/public/charts/5wQaSWdtq3F)
 
 ##### Memory
 
