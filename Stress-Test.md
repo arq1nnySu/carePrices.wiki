@@ -153,7 +153,7 @@ Tuvo una curva creciente con un pico de  22 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
 ##### RPM
-tuvo un promedio de 8.040 rpm y en el pico de carga 34.260 rpm
+tuvo un promedio de 8k rpm y en el pico de carga 12k rpm
 
 ##### Response Percentiles
 [![Response Percentiles](https://arq1nnysu.github.io/scenario3A/images/request.png)](https://rpm.newrelic.com/public/charts/eB1nLy1n8w0)
@@ -183,7 +183,22 @@ Tuvo una curva creciente con un pico de  28.5 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 110%
 ##### RPM
-tuvo un promedio de 7.800 rpm y en el pico de carga 39.360 rpm
+tuvo un promedio de 6k rpm y en el pico de carga 39.360 rpm
+
+##### Response Percentiles
+[![Response Percentiles](https://arq1nnysu.github.io/scenario3B/images/request.png)](https://rpm.newrelic.com/public/charts/fV8RezntpLK)
+
+##### Throughput
+
+[![Throughput](https://arq1nnysu.github.io/scenario3B/images/throughput.png)](https://rpm.newrelic.com/public/charts/iq1fvSD5jHJ)
+
+##### Garbage collection
+
+[![Throughput](https://arq1nnysu.github.io/scenario3B/images/GC.png)](https://rpm.newrelic.com/public/charts/4Tg5Moplagj)
+
+##### Memory
+
+[![Throughput](https://arq1nnysu.github.io/scenario3B/images/memory.png)](https://rpm.newrelic.com/public/charts/gSbpBZkmfWe)
 
 ## Conclusiones:
 
