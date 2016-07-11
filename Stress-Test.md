@@ -26,6 +26,24 @@ Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100
 ##### RPM
 tuvo un promedio de 8.040 rpm y en el pico de carga 34.000 rpm
 
+##### Response Percentiles
+
+[![Response Percentiles](https://arq1nnysu.github.io/scenario1A/images/request.png)](https://rpm.newrelic.com/public/charts/e4Ejp6HgJpW)
+
+##### Throughput
+
+[![Throughput](https://arq1nnysu.github.io/scenario1A/images/throughput.png)](https://rpm.newrelic.com/public/charts/e4Ejp6HgJpW)
+
+##### Garbage collection
+
+[![Throughput](https://arq1nnysu.github.io/scenario1A/images/GC.png)](https://rpm.newrelic.com/public/charts/bLrvPeaqNIl)
+
+##### Memory
+
+[![Throughput](https://arq1nnysu.github.io/scenario1A/images/memory.png)](https://rpm.newrelic.com/public/charts/gSbpBZkmfWe)
+
+
+
 #### [Caso 1B Desempeño de un nodo virtual de aplicación con 2 CPU; y 1 nodo de BD ](https://arq1nnysu.github.io/scenario1B)
 
 La aplicación respondió sin problema a todos los request. <br/>
