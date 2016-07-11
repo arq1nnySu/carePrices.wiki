@@ -44,6 +44,9 @@ Tuvo una curva creciente con un pico de  26 Mb/s
 ##### CPU usage
 Con este escenario el uso del cpu fue casi del 50% pero con varios picos del 100%
 
+
+## II) Casos de desempeño de Tolerancia a Fallos y Alta Disponibilidad:
+
 #### [Caso 3A. Desempeño de un nodo virtual de aplicación con 1 CPU; y 3 nodos de BD en réplica (2), eliminando un nodo Slave durante el tope de carga](https://arq1nnysu.github.io/scenario3A/index.html)
 
 Se elimino el nodo slave cuando el test de carga estaba al 80% (1:46). Aparentemente la aplicación no se vio perjudicada por eliminar el nodo, tuvo una performance bastante parecida al de la prueba anterior.
