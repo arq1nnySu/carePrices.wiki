@@ -32,7 +32,7 @@ tuvo un promedio de 8.040 rpm y en el pico de carga 34.000 rpm
 
 ##### Throughput
 
-[![Throughput](https://arq1nnysu.github.io/scenario1A/images/throughput.png)](https://rpm.newrelic.com/public/charts/e4Ejp6HgJpW)
+[![Throughput](https://arq1nnysu.github.io/scenario1A/images/throughput.png)](https://rpm.newrelic.com/public/charts/7moqToRrFzb)
 
 ##### Garbage collection
 
