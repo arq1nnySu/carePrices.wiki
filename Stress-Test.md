@@ -238,7 +238,14 @@ Con respecto a la performance de la aplicación, notamos que la primer limitaci�
 
 En general parece ser que nuestra aplicación responde bien cuando tiene una carga de 10k rpm. Cuando el Test de carga superaba esa cantidad, los tiempos de respuesta se elevaban bastante.
 
+Con respecto a las pruebas que hicimos en comparación con las pruebas de nuestros compañeros, nosotros solamente rampeamos usuarios en los 10 minutos.
+
+Si nos enfocamos en la actividad del GC de cada prueba, a simple vista llama mucho la atencion que el porcentaje es bastante alto con respecto a los parámetros normales. Creemos que la actividad de GC afecta bastante al rendimiento de la app.
+
 Luego de exponer nuestro informe y recibir el feedback, concluimos en no usar active en nuestra aplicación, osea que nuestra arquitectura elegida seria la misma que teníamos antes salvo active.
+
+
+
  
 
 
